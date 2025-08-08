@@ -210,7 +210,7 @@ export default function HomePage() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: index * 0.2 }}
             >
-              <p className="mb-4">"{testimonial.feedback}"</p>
+            <p className="mb-4">&quot;{testimonial.feedback}&quot;</p>
               <h4 className="font-semibold">- {testimonial.name}</h4>
             </motion.div>
           ))}
